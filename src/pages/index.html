@@ -34,8 +34,8 @@
     </figure>
     <div class="intro__text">
       <p class="label rv">Vítejte v Archway</p>
-      <p class="intro__big rv">Gotická klenba, útulné salonky a kuchyně, která stojí za návštěvu.</p>
-      <p class="intro__small rv">Polední menu podáváme od 11:00, večer vaříme z jídelního lístku a v salonkách pod klenbou uspořádáme i vaši oslavu. Najdete nás přímo na Velkém náměstí v Hradci Králové.</p>
+      <p class="intro__big rv">Místo, kde se historie snoubí s moderní gastronomií.</p>
+      <p class="intro__small rv">V srdci historického Hradce Králové, pod staletými klenbami, vzniká gastronomie inspirovaná chutěmi z celého světa. Pečlivě vybrané suroviny, důraz na detail a osobitý přístup ke každému pokrmu. Ať už k nám zavítáte na pracovní oběd, romantickou večeři nebo výjimečnou rodinnou oslavu, chceme, aby pro vás každá návštěva byla zážitkem.</p>
       <div class="facts rv">
         <div class="fact">
           <p class="fact__k">Provozní doba</p>
@@ -92,7 +92,6 @@
           
           <span class="crow__name">{{ cat.name }}</span>
           <span class="crow__items">{% for it in cat['items'][:3] %}{{ it.name }}{% if not loop.last %} · {% endif %}{% endfor %}</span>
-          <span class="crow__price">od {{ price_min(cat) }}&nbsp;Kč</span>
           <span class="crow__thumb">{{ m.pic(cat.img, '', '80px') }}</span>
         </a>
       </li>
